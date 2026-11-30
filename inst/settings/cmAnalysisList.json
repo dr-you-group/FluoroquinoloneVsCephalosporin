@@ -125,11 +125,11 @@
         "endDays": 0,
         "ConditionOccurrenceShortTerm": false
       },
-      "studyStartDate": 20100101,
+      "studyStartDate": 20130101,
       "washoutPeriod": 0,
       "firstExposureOnly": false,
       "attr_class": "args",
-      "studyEndDate": 20191231
+      "studyEndDate": 20221231
     },
     "trimByPs": false,
     "createStudyPopArgs": {
@@ -409,11 +409,11 @@
         "endDays": 0,
         "ConditionOccurrenceShortTerm": false
       },
-      "studyStartDate": 20100101,
+      "studyStartDate": 20130101,
       "washoutPeriod": 0,
       "firstExposureOnly": false,
       "attr_class": "args",
-      "studyEndDate": 20191231
+      "studyEndDate": 20221231
     },
     "trimByPs": false,
     "createStudyPopArgs": {
@@ -693,11 +693,11 @@
         "endDays": 0,
         "ConditionOccurrenceShortTerm": false
       },
-      "studyStartDate": 20100101,
+      "studyStartDate": 20130101,
       "washoutPeriod": 0,
       "firstExposureOnly": false,
       "attr_class": "args",
-      "studyEndDate": 20191231
+      "studyEndDate": 20221231
     },
     "trimByPs": false,
     "createStudyPopArgs": {
@@ -977,11 +977,11 @@
         "endDays": 0,
         "ConditionOccurrenceShortTerm": false
       },
-      "studyStartDate": 20100101,
+      "studyStartDate": 20130101,
       "washoutPeriod": 0,
       "firstExposureOnly": false,
       "attr_class": "args",
-      "studyEndDate": 20191231
+      "studyEndDate": 20221231
     },
     "trimByPs": false,
     "createStudyPopArgs": {
